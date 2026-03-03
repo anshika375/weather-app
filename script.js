@@ -14,7 +14,7 @@ form.addEventListener('submit' , searchForLocation)
 let target = 'Delhi'
 
 const fetchResults= async(targetLocation) =>{
-    let url= `http://api.weatherapi.com/v1/current.json?key=ea1e413655ac45089f4135037260203&q=${targetLocation}&aqi=no`;
+    let url= `https://api.weatherapi.com/v1/current.json?key=ea1e413655ac45089f4135037260203&q=${targetLocation}&aqi=no`;
 
     const res = await fetch(url)
 
@@ -48,5 +48,6 @@ function searchForLocation(e){
 
     fetchResults(target)
 }
+
 
 fetchResults(target)
